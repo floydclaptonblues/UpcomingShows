@@ -56,7 +56,9 @@ test('December 2026 calendar retains 39 shows, two closures and New Years Eve sl
  const show=(d,t)=>days.find(x=>x.isoDate==='2026-12-'+d).shows.find(x=>x.time.startsWith(t));
  assert.equal(show('03','6:00 PM').artist,'DEEJ TFK MOTHER RUCKUS');
  assert.equal(show('05','9:00 PM').artist,'PAGGY PRINE & SOUTHERN SOUL');
- assert.equal(show('12','9:00 PM').artist,'R&R SMOKIN’ FOUNDATION');
+ assert.equal(show('05','6:00 PM').artist,'FERAL HOUSECATS');
+ assert.equal(show('12','6:00 PM').artist,'BEBE & THE NEW STANDARD');
+ assert.equal(show('12','9:00 PM').artist,'FERAL HOUSECATS');
  assert.equal(show('31','10:00 PM').artist,'KEEP IN ROLLING BRASS BAND');
  assert.equal(show('31','10:00 PM').end_time_next_day,true);
  assert.deepEqual(days.find(d=>d.isoDate==='2026-12-31').shows.map(s=>s.time.split(' – ')[0]),['4:00 PM','7:00 PM','10:00 PM']);
