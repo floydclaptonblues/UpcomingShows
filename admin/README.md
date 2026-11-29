@@ -23,7 +23,7 @@
 
 ## Functional contract
 
-- BMC: existing \`shows.json\` metadata/day lists/show objects are preserved; additions use \`isoDate\` (so January in another year works), \`date\`, \`shows\`, \`closed\`, and \`notice\`. Event start/end times must be on the same day. The website reads exact artist names and explicit photo paths.
+- BMC: existing \`shows.json\` metadata/day lists/show objects are preserved; additions use \`isoDate\` (so January in another year works), \`date\`, \`shows\`, \`closed\`, and \`notice\`. Event start/end times normally must be on the same day. Late shows starting after 8 PM may end overnight until 4 AM. The November 29 December schedule includes approximate, unconfirmed end times. The website reads exact artist names and explicit photo paths.
 - The editor **does not invent ending times**. Existing 2.5-hour show slots were inherited from the source schedule and are not confirmed performance durations; new edits require the editor to enter an ending time.
 - A closure may only be entered if all shows for that day have been rescheduled or removed. It publishes a closure notice rather than a fake band.
 - Public calendar/homepage/livestream readers use the existing \`shows.json\`; the companion PWA change fetches that same file with its hardcoded historical schedule as the network-failure fallback.

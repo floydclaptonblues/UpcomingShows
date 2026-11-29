@@ -1,7 +1,7 @@
 name: Verify GitHub-native admin
 on:
   push:
-    branches: [feature/github-native-admin-20261030]
+    branches: [main, feature/github-native-admin-20261030]
     paths: ['admin/**','shows.json','script.js','tests/**','.github/workflows/admin-verify.yml']
   pull_request:
     paths: ['admin/**','shows.json','script.js','tests/**','.github/workflows/admin-verify.yml']

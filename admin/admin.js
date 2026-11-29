@@ -208,8 +208,9 @@ async function saveShow(event){
   let show;
   if(c.mode==='bmc'){
     const start=field(f,'start').value,end=field(f,'end').value;
-    if(!start||!end||end<=start)throw Error('Start/end times must be valid and on the same date.');
-    show={time:clockTo12(start)+' – '+clockTo12(end),artist,photo,alt,headliner:field(f,'headliner').checked};
+    if(!start||!end)throw Error('Start and end times are required.');
+    if(end<=start && !(start>='20:00' && end<='04:00'))throw Error('End time must follow start, except for late shows that finish after midnight (by 4 AM).');
+    show={time:clockTo12(start)+' – '+clockTo12(end),artist,photo,alt,headliner:field(f,'headliner').checked,end_time_confirmed:false,...(end<=start?{end_time_next_day:true}:{})};
     if(state.editing){
       const {iso:old,index}=state.editing;
       const oldDay=next.shows.find(d=>isoForDay(d,next)===old);
