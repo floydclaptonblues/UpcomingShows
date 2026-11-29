@@ -4,7 +4,7 @@
   "title": "Upcoming Shows",
   "subtitle": "October–December 2026 • Balcony Music Club",
   "last_updated": "2026-11-29",
-  "source_note": "October 2026 schedule retained as originally supplied, including the October 27 update for Epic Funk Brass Band on October 31 at 6 PM. November 2026 schedule supplied by owner October 29: 41 performance slots on 16 show dates, plus Thanksgiving November 26 marked CLOSED (no performances). November 28 at 9 PM remains TBD. Artist billing preserved verbatim, including KEEPING IT ROLLING BRASS BAND on November 7. Start times are supplied; end times follow the prior 2.5-hour calendar slot convention and are not newly confirmed. All times America/Chicago. November 8, 2026 management correction from Culley: November 21 at 6 PM is BeBe & The New Standard (previously BEBE & THE STANDARDS); November 27 at 9 PM is Keep It Rolling Brass Band (replacing the prior ADO SOUL billing); November 28 at 9 PM is The Essentials (previously TBD). All other slots and inherited calendar end times retained. November 29, 2026: December schedule added as supplied: 39 slots on 15 performance dates; December 24 and 25 CLOSED. Supplied start times preserved. End times are unconfirmed approximations using the prior 2.5-hour display convention. December 31 has special 4 PM, 7 PM and 10 PM start times; the provisional final slot ends about 12:30 AM January 1. Band billing preserved verbatim, including DEEJ TFK, PAGGY PRINE, and KEEP IN ROLLING BRASS BAND.",
+  "source_note": "October 2026 schedule retained as originally supplied, including the October 27 update for Epic Funk Brass Band on October 31 at 6 PM. November 2026 schedule supplied by owner October 29: 41 performance slots on 16 show dates, plus Thanksgiving November 26 marked CLOSED (no performances). November 28 at 9 PM remains TBD. Artist billing preserved verbatim, including KEEPING IT ROLLING BRASS BAND on November 7. Start times are supplied; end times follow the prior 2.5-hour calendar slot convention and are not newly confirmed. All times America/Chicago. November 8, 2026 management correction from Culley: November 21 at 6 PM is BeBe & The New Standard (previously BEBE & THE STANDARDS); November 27 at 9 PM is Keep It Rolling Brass Band (replacing the prior ADO SOUL billing); November 28 at 9 PM is The Essentials (previously TBD). All other slots and inherited calendar end times retained. November 29, 2026: December schedule added as supplied: 39 slots on 15 performance dates; December 24 and 25 CLOSED. Supplied start times preserved. End times are unconfirmed approximations using the prior 2.5-hour display convention. December 31 has special 4 PM, 7 PM and 10 PM start times; the provisional final slot ends about 12:30 AM January 1. Band billing preserved verbatim, including DEEJ TFK, PAGGY PRINE, and KEEP IN ROLLING BRASS BAND. November 29, 2026, Culley GM revision: December 5 at 6 PM and December 12 at 9 PM are FERAL HOUSECATS, replacing MAURICE CADE & ESS and R&R SMOKIN’ FOUNDATION respectively. All other December 5/12 performances remain as originally listed; approximate calendar end times are unconfirmed.",
   "shows": [
     {
       "date": "Thursday • October 1",
@@ -861,9 +861,9 @@
         },
         {
           "time": "6:00 PM – 8:30 PM",
-          "artist": "MAURICE CADE & ESS",
-          "photo": "assets/artists/Maurice%20Cade%20%26%20ESS%20Sunday%206pm.jpg",
-          "alt": "MAURICE CADE & ESS promo photo",
+          "artist": "FERAL HOUSECATS",
+          "photo": "",
+          "alt": "",
           "headliner": false,
           "end_time_confirmed": false
         },
@@ -973,7 +973,7 @@
         },
         {
           "time": "9:00 PM – 11:30 PM",
-          "artist": "R&R SMOKIN’ FOUNDATION",
+          "artist": "FERAL HOUSECATS",
           "photo": "",
           "alt": "",
           "headliner": true,
