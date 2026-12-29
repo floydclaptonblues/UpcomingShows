@@ -59,9 +59,26 @@ test('December 2026 calendar retains 39 shows, two closures and New Years Eve sl
  assert.equal(show('05','6:00 PM').artist,'FERAL HOUSECATS');
  assert.equal(show('12','6:00 PM').artist,'BEBE & THE NEW STANDARD');
  assert.equal(show('12','9:00 PM').artist,'FERAL HOUSECATS');
- assert.equal(show('31','10:00 PM').artist,'KEEP IN ROLLING BRASS BAND');
+ assert.equal(show('31','4:00 PM').artist,'MOTHER RUCKUS');
+ assert.equal(show('31','7:00 PM').artist,'PAGGY PRINE & SOUTHERN SOUL');
+ assert.equal(show('31','10:00 PM').artist,'KEEP IT ROLLING BRASS BAND');
  assert.equal(show('31','10:00 PM').end_time_next_day,true);
  assert.deepEqual(days.find(d=>d.isoDate==='2026-12-31').shows.map(s=>s.time.split(' – ')[0]),['4:00 PM','7:00 PM','10:00 PM']);
  assert.ok(days.every(d=>d.shows.every(s=>s.end_time_confirmed===false)));
- assert.equal(data.shows.reduce((n,d)=>n+d.shows.length,0),127);
+ assert.equal(data.shows.filter(d=>!d.isoDate?.startsWith('2027-01-')).reduce((n,d)=>n+d.shows.length,0),127);
+});
+
+test('January 2027 calendar has 48 shows and revised start times',()=>{
+ const data=JSON.parse(read('shows.json')),days=data.shows.filter(d=>d.isoDate?.startsWith('2027-01-'));
+ assert.equal(days.length,19);
+ assert.equal(days.reduce((n,d)=>n+d.shows.length,0),48);
+ assert.deepEqual(days.map(d=>Number(d.isoDate.slice(-2))),[1,2,3,7,8,9,10,14,15,16,17,21,22,23,24,28,29,30,31]);
+ for(const d of days){
+  const starts=d.shows.map(s=>s.time.split(' – ')[0]);
+  assert.deepEqual(starts,/^(Saturday|Sunday)/.test(d.date)?['4:00 PM','7:00 PM','10:00 PM']:['7:00 PM','10:00 PM']);
+  assert.ok(d.shows.every(s=>s.end_time_confirmed===false));
+  assert.equal(d.shows.at(-1).end_time_next_day,true);
+ }
+ assert.equal(days[0].shows[0].artist,'KIM INDA WIND BAND');
+ assert.equal(days.at(-1).shows.at(-1).artist,'MOJO WORKERS');
 });
